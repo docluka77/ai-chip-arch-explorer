@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the visualization and the revision used. Credit the original sources separately when quoting measurements or figures."
+type: software
+title: "AI 芯片架构探索与观察室 (AI Chip Architecture Explorer)"
+authors:
+  - name: "docluka77"
+    website: "https://github.com/docluka77"
+repository-code: "https://github.com/docluka77/ai-chip-arch-explorer"
+url: "https://docluka77.github.io/ai-chip-arch-explorer/"
+license-url: "https://github.com/docluka77/ai-chip-arch-explorer/blob/main/LICENSE"
+keywords:
+  - accelerator architecture
+  - interactive visualization
+  - dataflow
+  - design space exploration

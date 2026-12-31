@@ -79,6 +79,10 @@ node observatory/scripts/check-all.mjs
 - **经典架构与建模**：Eyeriss (ISCA'16 / JSSC'17) · ShiDianNao (ISCA'15) · NVIDIA NVDLA Hardware Spec · MAESTRO (MICRO'19)
 - **现代芯片与集群系统**：NVIDIA Blackwell / Hopper Architecture Whitepapers · Google TPU v4/v5p · Groq ISCA'20/22 · DeepSeek-V3 / V4.1 & DeepEP · Alibaba SRNIC (NSDI'23) 等共 161 份公开技术文献（详见 [观察室 `#sources`](https://docluka77.github.io/ai-chip-arch-explorer/observatory/#sources) 与 [`observatory/README.md`](observatory/README.md)）。
 
+## 引用与资料溯源
+
+引用本工具时可使用[引用信息](CITATION.cff)，并注明页面、交互配置与访问日期。引用论文数值或厂商图表时，请查阅[第三方资料与来源](THIRD_PARTY_NOTICES.md)，同时引用原始出处。引用与复用授权分别处理。
+
 ## 版权与使用范围
 
 Copyright (c) 2026 DOCLUKA77. All rights reserved.
