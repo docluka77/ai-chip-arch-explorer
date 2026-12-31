@@ -60,6 +60,8 @@ ai-chip-arch-explorer/
 ```
 
 ### 本地运行与自动化校验
+
+> 下列命令说明如何预览和校验项目。复用或自行部署前，请先查看[仓库版权声明](LICENSE)。
 两个网页均为纯前端静态页面，可直接用浏览器打开 `index.html` 或 `observatory/index.html`。若需在本地启动 HTTP 服务或运行观察室的数据与契约自检（无需 `npm install`）：
 
 ```bash
@@ -72,8 +74,15 @@ node observatory/scripts/check-all.mjs
 
 ---
 
-## 📚 核心参考与许可说明
+## 📚 核心参考
 
 - **经典架构与建模**：Eyeriss (ISCA'16 / JSSC'17) · ShiDianNao (ISCA'15) · NVIDIA NVDLA Hardware Spec · MAESTRO (MICRO'19)
 - **现代芯片与集群系统**：NVIDIA Blackwell / Hopper Architecture Whitepapers · Google TPU v4/v5p · Groq ISCA'20/22 · DeepSeek-V3 / V4.1 & DeepEP · Alibaba SRNIC (NSDI'23) 等共 161 份公开技术文献（详见 [观察室 `#sources`](https://docluka77.github.io/ai-chip-arch-explorer/observatory/#sources) 与 [`observatory/README.md`](observatory/README.md)）。
-- **许可说明**：原创代码与可视化表达保留所有权利（详见 [`observatory/LICENSE`](observatory/LICENSE) 与 [`observatory/THIRD_PARTY_NOTICES.md`](observatory/THIRD_PARTY_NOTICES.md)）。
+
+## 版权与使用范围
+
+Copyright (c) 2026 DOCLUKA77. All rights reserved.
+
+[芯片架构探索页](index.html)与[观察室](observatory/)均可在作者发布的页面中浏览和交互。原创代码、界面、插图、动画和解释文字保留所有权利。除适用法律与托管平台条款允许的情形外，复制复用、改编、转载、再分发或自行部署均须事先取得版权人的书面许可，商业和非商业用途均适用。GitHub 站内查看与 fork 的权利不受影响。
+
+芯片架构事实、论文和厂商原图，以及外部脚本与字体等第三方资源，仍按各自的权利和许可处理。详见[仓库版权声明](LICENSE)、[观察室声明](observatory/LICENSE)与[第三方资料说明](observatory/THIRD_PARTY_NOTICES.md)。
